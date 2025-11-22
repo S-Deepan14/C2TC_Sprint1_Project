@@ -12,7 +12,11 @@ public class ShopOwnerConfig implements WebMvcConfigurer {
 	@Override
 	public void addCorsMappings(CorsRegistry registry) {
 		registry.addMapping("/**")
+<<<<<<< HEAD
 			.allowedOrigins("http://localhost:4200/")
+=======
+			.allowedOrigins("http://localhost:3000/")
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
 			.allowedMethods("GET", "POST", "PUT", "DELETE");
 	}
 }

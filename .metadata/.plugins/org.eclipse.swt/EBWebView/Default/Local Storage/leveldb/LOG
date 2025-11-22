@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 2025/11/22-15:08:21.828 d10 Reusing MANIFEST C:\Users\surya\Downloads\deepan\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
 2025/11/22-15:08:21.841 d10 Recovering log #3
 2025/11/22-15:08:21.847 d10 Reusing old log C:\Users\surya\Downloads\deepan\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 
+=======
+2025/11/14-14:29:45.381 3488 Reusing MANIFEST D:\TNSIF\C2TC PROJECTS\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2025/11/14-14:29:45.393 3488 Recovering log #3
+2025/11/14-14:29:45.397 3488 Reusing old log D:\TNSIF\C2TC PROJECTS\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0

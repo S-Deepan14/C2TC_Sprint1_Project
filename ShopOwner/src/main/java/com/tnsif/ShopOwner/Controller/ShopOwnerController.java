@@ -19,13 +19,34 @@ public class ShopOwnerController {
 
     @Autowired
     private ShopOwnerService shopOwnerService;
+<<<<<<< HEAD
     
     @GetMapping("/shopowners")
+=======
+
+    // ✅ Retrieve all shop owners
+    
+    @GetMapping("/shopowners")
+    public String message() {
+    	return "Deepan";
+    }
+    
+    @GetMapping("/malar")
+    public String malar() {
+    	return "Poo malar kannan";
+    }
+    
+    @GetMapping("/shopowners/all")
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
     public ResponseEntity<List<ShopOwner>> listAll() {
         List<ShopOwner> list = shopOwnerService.listAll();
         return ResponseEntity.ok(list);
     }
 
+<<<<<<< HEAD
+=======
+    // ✅ Retrieve by ID
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
     @GetMapping("/shopowners/{id}")
     public ResponseEntity<ShopOwner> getById(@PathVariable Long id) {
         try {
@@ -36,13 +57,22 @@ public class ShopOwnerController {
         }
     }
 
+<<<<<<< HEAD
     @PostMapping("/shopowners")
+=======
+    // ✅ Create new shop owner
+    @PostMapping("/shopowners/all")
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
     public ResponseEntity<ShopOwner> create(@Valid @RequestBody ShopOwner shopOwner) {
         shopOwner.setId(null); // force Hibernate to create a new record
         ShopOwner saved = shopOwnerService.save(shopOwner);
         return ResponseEntity.status(HttpStatus.CREATED).body(saved);
     }
 
+<<<<<<< HEAD
+=======
+    // ✅ Update existing shop owner
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
     @PutMapping("/shopowners/{id}")
     public ResponseEntity<ShopOwner> update(@PathVariable Long id, @Valid @RequestBody ShopOwner input) {
         try {
@@ -64,6 +94,10 @@ public class ShopOwnerController {
         }
     }
 
+<<<<<<< HEAD
+=======
+    // ✅ Delete a shop owner
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
     @DeleteMapping("/shopowners/{id}")
     public ResponseEntity<Void> delete(@PathVariable Long id) {
         try {

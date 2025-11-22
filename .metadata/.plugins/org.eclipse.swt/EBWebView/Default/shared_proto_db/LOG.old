@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 2025/11/22-14:49:39.734 1990 Creating DB C:\Users\surya\Downloads\deepan\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db since it was missing.
 2025/11/22-14:49:39.740 1990 Reusing MANIFEST C:\Users\surya\Downloads\deepan\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
+=======
+2025/11/14-14:29:35.088 2360 Creating DB D:\TNSIF\C2TC PROJECTS\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db since it was missing.
+2025/11/14-14:29:35.094 2360 Reusing MANIFEST D:\TNSIF\C2TC PROJECTS\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0

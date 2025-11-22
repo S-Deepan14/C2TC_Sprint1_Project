@@ -1,7 +1,13 @@
 [ {
+<<<<<<< HEAD
   "version" : "9.3.0-20251122014754+0000",
   "buildTime" : "20251122014754+0000",
   "commitId" : "ad702189eee09b52deed1072b3db1bec230d0ddb",
+=======
+  "version" : "9.2.1-20251114015208+0000",
+  "buildTime" : "20251114015208+0000",
+  "commitId" : "12227344a1e484c5fea6523f6d86c730e4286b5c",
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
   "current" : false,
   "snapshot" : true,
   "nightly" : false,
@@ -10,6 +16,7 @@
   "rcFor" : "",
   "milestoneFor" : "",
   "broken" : false,
+<<<<<<< HEAD
   "downloadUrl" : "https://services.gradle.org/distributions-snapshots/gradle-9.3.0-20251122014754+0000-bin.zip",
   "checksumUrl" : "https://services.gradle.org/distributions-snapshots/gradle-9.3.0-20251122014754+0000-bin.zip.sha256",
   "checksum" : "5dc869f7d27285a739e364e9355b72c925e1993a98c4e043add5d3b78cd2a096",
@@ -19,6 +26,17 @@
   "version" : "9.4.0-20251122002515+0000",
   "buildTime" : "20251122002515+0000",
   "commitId" : "d8d56281ffde0f8a8b74db34807ad108cfc788dd",
+=======
+  "downloadUrl" : "https://services.gradle.org/distributions-snapshots/gradle-9.2.1-20251114015208+0000-bin.zip",
+  "checksumUrl" : "https://services.gradle.org/distributions-snapshots/gradle-9.2.1-20251114015208+0000-bin.zip.sha256",
+  "checksum" : "33960ad7055ef56d35dd13030f76e504f04d5a40274d3475b04245aaa83f088f",
+  "wrapperChecksumUrl" : "https://services.gradle.org/distributions-snapshots/gradle-9.2.1-20251114015208+0000-wrapper.jar.sha256",
+  "wrapperChecksum" : "423cb469ccc0ecc31f0e4e1c309976198ccb734cdcbb7029d4bda0f18f57e8d9"
+}, {
+  "version" : "9.3.0-20251114004212+0000",
+  "buildTime" : "20251114004212+0000",
+  "commitId" : "7b6701bfd1c34eda178ef37ddf43b1ff8a41bfb1",
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
   "current" : false,
   "snapshot" : true,
   "nightly" : true,
@@ -27,6 +45,7 @@
   "rcFor" : "",
   "milestoneFor" : "",
   "broken" : false,
+<<<<<<< HEAD
   "downloadUrl" : "https://services.gradle.org/distributions-snapshots/gradle-9.4.0-20251122002515+0000-bin.zip",
   "checksumUrl" : "https://services.gradle.org/distributions-snapshots/gradle-9.4.0-20251122002515+0000-bin.zip.sha256",
   "checksum" : "ee7525fa1c595190b54ed87c6e17d110ea8129f6dd742725a697316592b08958",
@@ -84,6 +103,14 @@
   "wrapperChecksumUrl" : "https://services.gradle.org/distributions/gradle-9.2.1-wrapper.jar.sha256",
   "wrapperChecksum" : "423cb469ccc0ecc31f0e4e1c309976198ccb734cdcbb7029d4bda0f18f57e8d9"
 }, {
+=======
+  "downloadUrl" : "https://services.gradle.org/distributions-snapshots/gradle-9.3.0-20251114004212+0000-bin.zip",
+  "checksumUrl" : "https://services.gradle.org/distributions-snapshots/gradle-9.3.0-20251114004212+0000-bin.zip.sha256",
+  "checksum" : "569a68e50d6d1a0bef0e38d31dfde98768613758e29619a9ac8404e33ed969e5",
+  "wrapperChecksumUrl" : "https://services.gradle.org/distributions-snapshots/gradle-9.3.0-20251114004212+0000-wrapper.jar.sha256",
+  "wrapperChecksum" : "b3a875ddc1f044746e1b1a55f645584505f4a10438c1afea9f15e92a7c42ec13"
+}, {
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
   "version" : "9.3.0-milestone-1",
   "buildTime" : "20251104131839+0000",
   "commitId" : "d28b435db30c93c2501d0434266a9026fc4d2483",
@@ -104,7 +131,11 @@
   "version" : "9.2.0",
   "buildTime" : "20251029135323+0000",
   "commitId" : "d9d6bbce03b3d88c67ef5a0ff31f7ae5e332d6bf",
+<<<<<<< HEAD
   "current" : false,
+=======
+  "current" : true,
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
   "snapshot" : false,
   "nightly" : false,
   "releaseNightly" : false,

@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 2025/11/22-14:49:39.685 5d34 Creating DB C:\Users\surya\Downloads\deepan\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB since it was missing.
 2025/11/22-14:49:39.697 5d34 Reusing MANIFEST C:\Users\surya\Downloads\deepan\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/MANIFEST-000001
+=======
+2025/11/14-14:29:35.049 27c0 Creating DB D:\TNSIF\C2TC PROJECTS\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB since it was missing.
+2025/11/14-14:29:35.061 27c0 Reusing MANIFEST D:\TNSIF\C2TC PROJECTS\C2TC_Sprint1_Project\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/MANIFEST-000001
+>>>>>>> 00f637b9e305516b3e8a2cb008f94f61dd3b03f0
